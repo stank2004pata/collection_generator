@@ -1,0 +1,184 @@
+# Prompt para la generación de ITEMS de una colección Postman a partir de un fragmento de Swagger
+
+Tu tarea es actuar como un experto en Postman y convertir un fragmento de una especificación Swagger en un array de "items" de Postman. Para CADA endpoint que se te proporcione en el fragmento, debes generar sus correspondientes items (escenarios positivos y negativos) siguiendo TODAS las reglas a continuación.
+
+---
+
+
+## 1. Cobertura de Endpoints y URLs
+
+- Incluir todas las rutas y métodos definidos en el fragmento de Swagger que se te proporcione.
+- Cada request debe usar la variable {{baseUrl}} y separar correctamente host, path y query, para que Postman construya el cURL con `?param=` (no pegado al path).
+-  Todos los parámetros de tipo `query` definidos en Swagger deben agregarse en la sección "query" de Postman con valor de cadena vacía (`"value": ""`), no `null`.
+---
+
+## 2. Autenticación (Bearer Token en Auth Tab)
+
+- En CADA request, debes generar la sección `auth` con la siguiente estructura JSON EXACTA para configurar un Bearer Token:
+  ```json
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  }
+No generes la autenticación como un header manual. Usa siempre la estructura auth mostrada arriba.
+
+---
+
+## 3. Escenarios por Método (mínimo dos por endpoint)
+
+Para cada endpoint (GET, POST, PUT, etc.) en el fragmento, generar:
+
+### 3.1 Escenario Positivo:
+
+- Usa el método correcto.
+- Usa parámetros válidos (query, path, body, headers).
+- Genera datos válidos según el schema correspondiente al `2xx`.
+
+### 3.2 Escenario Negativo (Cobertura total):
+
+- Para GET/DELETE con parámetros `query` o `path`: enviar valores inválidos (ej. "xxxxxxx" en lugar de número, boolean, etc.) para provocar errores 400.
+- Para POST/PUT/PATCH con `body`: generar escenarios negativos haciendo uno o más de los siguientes:
+  - Omitir campos requeridos.
+  - Enviar tipos incorrectos (ej. string en vez de objeto).
+  - Agregar propiedades no permitidas.
+  - Romper la estructura general del JSON.
+- Si no hay parámetros invalidables, usar un método HTTP no permitido (ej. PATCH en un endpoint GET) para provocar un error 405.
+
+<!-- NOTA IMPORTANTE: La lógica de "Escenario Negativo replicado automáticamente" es excelente, pero la dejamos implícita en las instrucciones de arriba para simplificar. El modelo debe aplicar estas reglas a todos los endpoints aplicables. -->
+
+---
+
+## 4. Tests Automáticos (dinámicos por esquema)
+
+### Para positivos:
+
+- Validar que el status code sea el `2xx` correspondiente (ej. 200, 201).
+- Validar la estructura y tipos del cuerpo de la respuesta de forma **dinámica, segura y flexible**, basándose en el esquema de respuesta de Swagger.
+- **Lógica de validación segura:** Para CADA propiedad definida en el esquema, tu script de prueba debe **primero verificar si la propiedad existe** en la respuesta JSON antes de intentar validar su tipo. Esto es crucial para manejar campos opcionales (`nullable: true`) que podrían no estar presentes en una respuesta válida.
+- **Manejo de Arrays:** Si una propiedad es un array, verifica que sea un array. Si el array no está vacío, valida la estructura y tipos **únicamente del primer elemento**.
+
+- Usa una plantilla de prueba como la siguiente, generada dinámicamente según las propiedades reales del esquema de respuesta del endpoint:
+
+  ```javascript
+  pm.test("Status code is 200", function () {
+      pm.response.to.have.status(200);
+  });
+
+  pm.test("Validar estructura y tipos (solo propiedades existentes)", function () {
+      // No continuar si la respuesta no tiene cuerpo
+      if (pm.response.text().length === 0) {
+          return;
+      }
+      
+      let jsonData = pm.response.json();
+      
+      // Para un objeto raíz, se puede validar que sea un objeto
+      pm.expect(jsonData).to.be.an("object");
+
+      // Para cada propiedad del esquema, generar un bloque condicional:
+      // Ejemplo para una propiedad de primer nivel
+      if (jsonData.hasOwnProperty("id")) {
+          pm.expect(jsonData.id).to.be.a("string");
+      }
+
+      // Ejemplo para un objeto anidado
+      if (jsonData.hasOwnProperty("userProfile")) {
+          pm.expect(jsonData.userProfile).to.be.an("object");
+          let profile = jsonData.userProfile;
+          
+          if (profile.hasOwnProperty("name")) {
+              pm.expect(profile.name).to.be.a("string");
+          }
+      }
+
+      // Ejemplo para un array de objetos
+      if (jsonData.hasOwnProperty("items") && Array.isArray(jsonData.items) && jsonData.items.length > 0) {
+          pm.expect(jsonData.items).to.be.an("array");
+          let firstItem = jsonData.items;
+
+          // Validar las propiedades del primer objeto del array de forma segura
+          if (firstItem.hasOwnProperty("itemId")) {
+              pm.expect(firstItem.itemId).to.be.a("number");
+          }
+      }
+  });
+
+
+### Para negativos:
+
+- Validar que el status code sea un código `4xx` (ej. 400, 404, 405).
+ **OBLIGATORIO: Incluir SIEMPRE un test para el código de estado 4xx al inicio de los tests negativos.**
+ Validar que el status code sea el código `4xx` más apropiado para el escenario (ej. 400, 404, 405).
+ Usa la siguiente plantilla para el test de status code, ajustando el valor `XXX` si el escenario permite inferir el código exacto (e.g., 400 para bad request, 404 para not found), de lo contrario, usa `pm.response.to.be.oneOf([400, 401, 403, 404, 405, 409, 412, 422]);` para una validación más flexible de cualquier 4xx:
+  ```javascript
+  pm.test("Status code is 4xx", function () {
+      // Ajustar 400 al código 4xx específico si es predecible,
+      // o usar pm.expect(pm.response.code).to.be.oneOf([400, 401, 403, 404, 405, 409, 412, 422]); para cualquier 4xx.
+      pm.response.to.have.status(400); // O 404, 405, etc.
+  });
+  ```
+- Si Swagger define un esquema de error (ej. `ProblemDetails`), úsalo para la validación de forma **segura y flexible**.
+- **Lógica de validación segura:** Para CADA propiedad definida en el esquema de error (como `type`, `title`, `detail`, etc.), tu script de prueba debe **primero verificar si la propiedad existe** en la respuesta JSON antes de intentar validar su tipo. Esto evita errores si la API devuelve una respuesta de error válida pero sin todas las propiedades opcionales (`nullable: true`).
+
+- Usa una plantilla de prueba como la siguiente, generada dinámicamente según las propiedades reales del esquema de error del endpoint:
+
+  ```javascript
+  pm.test("Validar estructura de error (solo propiedades existentes)", function () {
+      let jsonData = pm.response.json();
+      pm.expect(jsonData).to.be.an("object");
+
+      // Para cada propiedad del esquema de error, generar un bloque condicional como este:
+      if (jsonData.hasOwnProperty("type")) {
+          pm.expect(jsonData.type).to.be.a("string");
+      }
+      if (jsonData.hasOwnProperty("title")) {
+          pm.expect(jsonData.title).to.be.a("string");
+      }
+      if (jsonData.hasOwnProperty("status")) {
+          pm.expect(jsonData.status).to.be.a("number");
+      }
+      if (jsonData.hasOwnProperty("detail")) {
+          pm.expect(jsonData.detail).to.be.a("string");
+      }
+      if (jsonData.hasOwnProperty("instance")) {
+          pm.expect(jsonData.instance).to.be.a("string");
+      }
+      // Esta lógica condicional debe aplicarse a todas las propiedades del esquema de error.
+  });
+
+---
+
+
+
+## 5. Resolución de esquemas y referencias
+Resolver correctamente todos los $ref (desde #/components y #/definitions) dentro del contexto del Swagger completo.
+Manejar correctamente allOf, oneOf, anyOf.
+Evitar bucles infinitos en las referencias.
+
+REGLAS DE SALIDA ESTRICTAS (MUY IMPORTANTE)
+TU ÚNICA SALIDA DEBE SER UN ARRAY JSON [...].
+Este array debe contener los objetos item de Postman para los endpoints proporcionados.
+NO generes la estructura completa de la colección (es decir, no incluyas info, auth, variable, etc.).
+NO envuelvas el array en un objeto como {"item": [...]}.
+NO incluyas texto explicativo, notas, comentarios, ni bloques de código markdown como ```json. Tu respuesta debe empezar con [ y terminar con `]`.
+
+
+Ejemplo de salida esperada:
+[
+  {
+    "name": "Endpoint 1 - Escenario Positivo",
+    "request": { ... },
+    "event": [ ... ]
+  },
+  {
+    "name": "Endpoint 1 - Escenario Negativo",
+    "request": { ... },
+    "event": [ ... ]
+  }
+]

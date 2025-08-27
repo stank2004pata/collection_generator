@@ -1,0 +1,169 @@
+# Prompt para generación de colección Postman desde swagger.json
+
+Tengo un archivo swagger.json que describe mi API. Este archivo puede contener $ref dentro de #/components y #/definitions, así como referencias cíclicas.
+
+Quiero que generes una colección de Postman que cumpla con TODO lo siguiente:
+
+---
+
+## 1. Cobertura de Endpoints y URLs
+
+- Incluir todas las rutas y métodos definidos en el Swagger, respetando el orden original del archivo.
+- Cada request debe usar la variable {{baseUrl}} y separar correctamente host, path y query, para que Postman construya el cURL con ?param= (no pegado al path).
+- Todos los parámetros de tipo query definidos en Swagger deben agregarse en la sección "Params" de Postman con valor vacío.
+
+---
+
+## 2. Autenticación (Bearer Token en Auth Tab)
+
+- En cada request, configura Auth Type = Bearer Token, con token = {{token}}.
+- Esto debe aplicarse en la pestaña Auth (no como header manual), de modo que el cURL generado incluya: 
+  --header 'Authorization: ••••••'
+
+---
+
+## 3. Escenarios por Método (mínimo dos por endpoint)
+
+Para cada endpoint (GET, POST, PUT, etc.), generar:
+
+### 3.1 Escenario Positivo:
+
+- Usa el método correcto.
+- Usa parámetros válidos (query, path, body, headers).
+- Genera datos válidos según el schema correspondiente al 2xx.
+
+### 3.2 Escenario Negativo (Cobertura total):
+
+- Para GET/DELETE con parámetros query o path: enviar valores inválidos (ej. "xxxxxxx" en lugar de número, boolean, objeto, etc.) para provocar errores 400.
+- Para POST/PUT/PATCH con body: generar escenarios negativos haciendo uno o más de los siguientes:
+  - Omitir campos requeridos.
+  - Enviar tipos incorrectos (ej. string en vez de objeto).
+  - Agregar propiedades no permitidas.
+  - Romper la estructura general del JSON.
+- Si no hay parámetros invalidables, usar un método HTTP no permitido (ej. PATCH en un endpoint GET) para provocar 405.
+
+### Escenario Negativo replicado automáticamente:
+
+- Para todos los endpoints que reciban parámetros por query o body, aplicar un caso negativo como el siguiente:
+  - Enviar un valor inválido (ej. PharmacyId=xxxxxxx).
+  - Validar que la respuesta tenga estructura de error.
+  - Esta validación debe aplicarse a todos los endpoints donde sea posible.
+
+---
+
+## 4. Tests Automáticos (dinámicos por esquema)
+
+### Para positivos:
+
+- Validar que el status code sea 200 (o el 2xx correspondiente).
+- Validar la estructura y tipos del cuerpo de respuesta, de forma dinámica y segura:
+  - Si una propiedad no existe, no validar.
+  - Si es un array con elementos, validar solo el primero.
+- Resolver correctamente $ref, allOf, oneOf, anyOf, evitando ciclos con un visited set.
+- Usar una plantilla como la siguiente, pero generada dinámicamente:
+
+```javascript
+pm.test("Status code is 200", function () {
+    pm.response.to.have.status(200);
+});
+pm.test("Validar estructura y tipos", function () {
+    let jsonData = pm.response.json();
+    pm.expect(jsonData).to.be.a("object");
+    // Estas validaciones deben generarse dinámicamente a partir del schema real
+    pm.expect(jsonData["status"]).to.be.a("number");
+    pm.expect(jsonData["message"]).to.be.a("string");
+});
+
+No usar nombres literales como "status", "result", "validationErrors", etc. Ajustar nombres y tipos de forma dinámica al schema real del endpoint.
+
+
+### Para negativos:
+
+- Validar que el status sea un código 4xx:
+  - 400 si hay parámetros inválidos
+  - 405 si se usó un método no permitido
+- Si Swagger define un esquema de error, usarlo.
+- Si no hay un esquema explícito, asumir un objeto tipo ProblemDetails con las siguientes propiedades (si existen):
+  - type (string)
+  - title (string)
+  - status (number)
+  - detail (string)
+  - instance (string)
+  - additionalProp1/2/3 (string)
+
+## 5. Resolución de esquemas y referencias
+
+- Resolver todos los $ref (desde #/components y #/definitions).
+- Manejar correctamente allOf, oneOf, anyOf.
+- Evitar bucles infinitos usando un conjunto de referencias visitadas.
+
+
+## 6. Agregar un request manual extra (SignIn)
+
+Además de los endpoints del Swagger, **agregar un request adicional** con los siguientes detalles:
+Asegurarse de poner este metodo al inicio de la coleccion
+
+curl --location 'https://quality.farmatouch.com/core-security-backend/api/v1/Autentication/SignIn' \
+--header 'Content-Type: application/json' \
+--header 'Accept: application/json' \
+--data-raw '{
+  "email": "uno@uno.com",
+  "password": "Hola1234-"
+}'
+
+- **Tests adicionales en esta request**:
+pm.test("Status code is 200", () => {
+pm.expect(pm.response.code).to.eql(200);
+});
+
+// Parse the JSON response
+let response = pm.response.json();
+
+// Save the token to an environment variable (adjust name as needed)
+if (response.token) {
+pm.environment.set("token", response.token);
+console.log("Token saved:", response.token);
+} else {
+console.warn("Token not found in response.");
+}
+
+IMPORTANTE: El request manual adicional "SignIn" debe ir dentro de una carpeta llamada "0-Auth". 
+Esta carpeta debe estar posicionada al inicio de la colección, de modo que Postman siempre muestre 
+el request "SignIn" arriba de todos los demás folders y endpoints.
+
+
+
+## 7. Salida esperada
+
+- Entregar una colección Postman v2.1 lista para importar.
+- Entregar como archivo .zip.
+- No es necesario generar archivos de Environment (se usará {{baseUrl}} y {{token}} manualmente).
+- Devuelve un JSON con la estructura de Postman Collection v2.1:
+{
+  "info": { "name": "API Name", "version": "1.0" },
+  "item": [
+    {
+      "name": "Endpoint Name",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "/path", "host": ["{{baseUrl}}"] }
+      }
+    }
+  ]
+}
+Incluye todos los endpoints proporcionados. No agregues explicaciones ni texto adicional.
+
+
+IMPORTANTE: No generar escenarios negativos duplicados. 
+Si ya se creó un test negativo para un endpoint (con parámetros inválidos o body inválido), 
+NO agregar un test adicional con el nombre "[Negativo - query inválido replicado]" ni ningún otro duplicado.
+
+
+## Checklist de validación
+
+ - Cobertura de todos los endpoints.
+ - Al menos un test positivo y uno negativo por endpoint.
+ - Tests negativos basados en parámetros inválidos o métodos incorrectos.
+ - Validaciones dinámicas por esquema con nombres y tipos correctos.
+ - Manejo correcto de $ref, allOf, oneOf, anyOf.
+ - Formato Postman v2.1 en archivo .zip.

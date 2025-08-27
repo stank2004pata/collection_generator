@@ -1,0 +1,4036 @@
+{
+  "parameters_to_investigate": [
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/Calendar/GetNextWeekSchedullesByPharmacy - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/Calendar/GetNextWeekSchedullesByPharmacy - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/Calendar/GetNextWeekBoundedSchedullesByPharmacy - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/Calendar/GetNextWeekBoundedSchedullesByPharmacy - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Calendar/GetCurrentStateByPharmacy - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Calendar/GetCurrentStateByPharmacy - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Calendar/GetDeferredBussinesDateTime - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Calendar/GetDeferredBussinesDateTime - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "MinutesDelayed",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Calendar/GetDeferredBussinesDateTime - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetPharmacySchedule - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetPharmacySchedule - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetCommentsByOrderId - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "orderId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetCommentsByOrderId - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "orderId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Comment/CreateOrderComment - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "userId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Comment/CreateOrderComment - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "orderId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Comment/CreatePharmacyComment - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Comment/CreatePharmacyComment - POST - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "reasonId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": 1
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Comment/CreatePharmacyComment - POST - Escenario Negativo - Missing required fields",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "GetCommentsByPharmacyId - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "GetCommentsByPharmacyId - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "offset",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": 0
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "GetCommentsByPharmacyId - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "reasonId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": 1
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "GetCommentsByPharmacyId - Escenario Negativo (pharmacyId inválido)",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "offset",
+      "value": "{{REEMPLAZAR_CON_NUMERO_INVALIDO}}",
+      "original_value_in_collection": 0
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "GetCommentsByPharmacyId - Escenario Negativo (pharmacyId inválido)",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "reasonId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": 1
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Comment/ExportPharmacyComments - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Comment/ExportPharmacyComments - POST - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "reasonId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": 1
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/ConfirmationCode/generate - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/ConfirmationCode/generate - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "orderId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/ConfirmationCode/generate - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "orderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/ConfirmationCode - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/ConfirmationCode - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "OrderId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/ConfirmationCode - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "OrderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/Drugstore/CreateDrugstore - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "isPreferred",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Drugstore/UpdateDrugstore - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "drugstoreId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Drugstore/UpdateDrugstore - POST - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "state",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Drugstore/UpdateDrugstore - POST - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "isPreferred",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Farmapay/PharmacyAccountNumber - PUT - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Farmapay/PharmacyAccountNumber - GET - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Farmapay/PharmacyAccountNumber - GET - Escenario Negativo - Invalid PharmacyId",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Farmapay/PharmacyAccountNumber - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/FrequentQuestion/AddFrequentQuestion - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "order",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": 1
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/FrequentQuestion/AddFrequentQuestion - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "active",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/GroupPharmacy/GetPharmacyGroupByFilter - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "offset",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": 0
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/GroupPharmacy/UpdateAssignPharmaciesToGroup - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "groupId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/GroupPharmacy/UpdateAssignPharmaciesToGroup - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (Invalid String Placeholder)",
+      "name": "groupId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/GroupPharmacy/UpdateGroupPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "groupId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/GroupPharmacy/UpdateGroupPharmacy - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "active",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/GroupPharmacy/UpdateGroupPharmacy - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (Invalid String Placeholder)",
+      "name": "groupId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "DELETE ",
+      "scenario_name": "/api/v1/GroupPharmacy/DeleteGroupPharmacy - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "DELETE ",
+      "scenario_name": "/api/v1/GroupPharmacy/DeleteGroupPharmacy - Escenario Negativo - Invalid Query Parameter",
+      "type": "Query Parameter",
+      "name": "GroupId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/GroupPharmacy/GetPharmacyGroupById - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "id",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/GroupPharmacy/GetPharmacyGroupById - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "id",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/HealthInsurance/All - GET - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Page",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/HealthInsurance/All - GET - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PageSize",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/HealthInsurance/Name - GET - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Criteria",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/HealthInsurance/Name - GET - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "SearchType",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/HealthInsurance/ExternalId - GET - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Criteria",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/HealthInsurance/ExternalId - GET - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "SearchType",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/HealthInsurance/PrevalidationTypeName - GET - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Page",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/HealthInsurance/PrevalidationTypeName - GET - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PageSize",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/HealthInsurance/PrevalidationTypeName - GET - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Type",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/IssueInfo/OrderIssueInfo - GET - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "orderId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/IssueInfo/OrderIssueInfo - POST - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "issuesInfo[0].typeId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": 1
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/IssueInfo/OrderIssueInfo - POST - Escenario Negativo (Missing orderId)",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "issuesInfo[0].typeId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": 1
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/MedicalCoverage/GetMedicalCoverageByCriteria - GET - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Criteria",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/MedicalCoverage/GetMedicalCoveragePaged - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/MedicalCoverage/GetMedicalCoveragePaged - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Page",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/MedicalCoverage/GetMedicalCoveragePaged - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PageSize",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/MedicalCoverage/GetMedicalCoveragePaged - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/MedicalCoverage/GetMedicalCoverageByKeyword - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/MedicalCoverage/GetMedicalCoverageByKeyword - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "KeyWord",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/MedicalCoverage/GetMedicalCoverageByKeyword - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/MedicalCoverage/GetPlanByMedicalCoverageId - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/MedicalCoverage/GetPlanByMedicalCoverageId - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "MedicalCoverageId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/MedicalCoverage/GetPlanByMedicalCoverageId - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/MedicalCoverage/GetPlanByMedicalCoverageId - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "MedicalCoverageId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "MedicalCoverage/GetCoverageExternalTraduction - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "MedicalCoverage/GetCoverageExternalTraduction - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "MedicalCoverageId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "Get all news for farmacies - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "active",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOperatorByOrderInstanceId - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOperatorByOrderInstanceId - Escenario Negativo - Invalid OrderInstanceId",
+      "type": "Query Parameter",
+      "name": "OrderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "OperatorId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Offset",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Limit",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Sort",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "OperatorName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "OperatorSurname",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "OperatorUsername",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "OperatorRoleName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "ApplicationKey",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Negativo (Offset inválido)",
+      "type": "Query Parameter",
+      "name": "OperatorId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Negativo (Offset inválido)",
+      "type": "Query Parameter",
+      "name": "Limit",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Negativo (Offset inválido)",
+      "type": "Query Parameter",
+      "name": "Sort",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Negativo (Offset inválido)",
+      "type": "Query Parameter",
+      "name": "PharmacyName",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Negativo (Offset inválido)",
+      "type": "Query Parameter",
+      "name": "OperatorName",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Negativo (Offset inválido)",
+      "type": "Query Parameter",
+      "name": "OperatorSurname",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Negativo (Offset inválido)",
+      "type": "Query Parameter",
+      "name": "OperatorUsername",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Negativo (Offset inválido)",
+      "type": "Query Parameter",
+      "name": "OperatorRoleName",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOperatorByFilters - Escenario Negativo (Offset inválido)",
+      "type": "Query Parameter",
+      "name": "ApplicationKey",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Operador/GetOrderInstanceOperatorsBySearch - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "searchParam",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/OperadorInstanciaPedido/CreateOperadorInstanciaPedido - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "instanciaPedidoId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/OperadorInstanciaPedido/CreateOperadorInstanciaPedido - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderInstanceOperatorsByPharmacyId - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Options/GetAllBySource - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "SourceKey",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Order/GetOrderDetailByOrderInstanceId - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Order/GetOrderStepDetail - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "OrderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Order/GetOrderStepDetail - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "OrderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/OrderInstance/GetOrderInstanceByDateRange - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "SinceDate",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/OrderInstance/GetOrderInstanceByDateRange - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "UntilDate",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/OrderInstance/GetOrderInstanceByCriteria - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "criteria",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderInstanceGroupCount - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Concentrator",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderInstanceGroupCountByFilter - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PaymentTypeId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderInstanceGroupCountByFilter - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "FilterId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderInstanceGroupCountByFilter - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "FilterValue",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderInstanceGroupCountByFilter - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Days",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderInstanceGroupCountByFilter - Escenario Negativo - FilterId inválido",
+      "type": "Query Parameter",
+      "name": "PaymentTypeId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderInstanceGroupCountByFilter - Escenario Negativo - FilterId inválido",
+      "type": "Query Parameter",
+      "name": "FilterValue",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderInstanceGroupCountByFilter - Escenario Negativo - FilterId inválido",
+      "type": "Query Parameter",
+      "name": "Days",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "OrderColumn",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "OrderDirection",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PaymentTypeId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "GroupStateId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "StateId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Limit",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Offset",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "FilterId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "FilterValue",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Days",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "OrderColumn",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "OrderDirection",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PaymentTypeId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "GroupStateId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "StateId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "Limit",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "xxxxxxx"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "Offset",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "xxxxxxx"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "FilterId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "xxxxxxx"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "FilterValue",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderByFilter - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "Days",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "xxxxxxx"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderInstanceQuoteInfo - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderInstanceQuoteInfo - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "OrderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/OrderInstance/ExportOrderInstances - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "filterValue",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "example"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/OrderInstance/ExportOrderInstances - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "groupStateId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/OrderInstance/ExportOrderInstances - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "stateId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/OrderInstance/ExportOrderInstances - POST - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "offset",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": 0
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/OrderTypeInstance/CreateOrderTypeInstance",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "onlinePayment",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/Pharmacy/UpdatePharmacy - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "updateCross",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/Pharmacy/UpdatePharmacy - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "pharmacyTypeId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": 1
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/Pharmacy/UpdatePharmacy - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "disabledReasonInfo.disabledReasonId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": 1
+    },
+    {
+      "endpoint": "PATCH ",
+      "scenario_name": "/api/v1/Pharmacy/UpdatePharmacyCoverageRange - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "PATCH ",
+      "scenario_name": "/api/v1/Pharmacy/UpdatePharmacyCoverageRange - Escenario Negativo (Omitir campos requeridos)",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "PATCH ",
+      "scenario_name": "/api/v1/Pharmacy/UpdatePharmacyBaseAmount - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "PATCH ",
+      "scenario_name": "/api/v1/Pharmacy/UpdatePharmacyBaseAmount - Escenario Negativo (Omitir campos requeridos)",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/SearchPharmacy - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Keyword",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "CurrentLatitude",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "CurrentLongitude",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "DistanceRange",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "SocialWorks",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "OpenNow",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Open24hours",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "OnlinePayment",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyPayment",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "DeliveryPayment",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PickupInStore",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "HomeDelivery",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "ActiveOnly",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "CustomerId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "CurrentLatitude",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "CurrentLongitude",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "DistanceRange",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "SocialWorks",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "OpenNow",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "Open24hours",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "OnlinePayment",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyPayment",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "DeliveryPayment",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PickupInStore",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "HomeDelivery",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByLocationApp - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "ActiveOnly",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByNameApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "CustomerId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByNameApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Keyword",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByNameApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Latitude",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByNameApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Longitude",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByNameApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "DistanceRange",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByNameApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "SocialWorks",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByNameApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "OpenNow",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByNameApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "Open24hours",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByNameApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "OnlinePayment",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByNameApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyPayment",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByNameApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "DeliveryPayment",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByNameApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PickupInStore",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByNameApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "HomeDelivery",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByNameApp - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "ActiveOnly",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByNameApp - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "CustomerId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByNameApp - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "Keyword",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/ByNameApp - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "SocialWorks",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/GetPharmaciesByFilters - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "query",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/GetPharmaciesByFilters - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "orderDate",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/GetPharmaciesByFilters - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "orderName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/GetPharmaciesByFilters - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "orderCufe",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/GetPharmaciesByFilters - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "limit",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": 0
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/GetPharmaciesByFilters - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "offset",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": 0
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/GetPharmaciesByFilters - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "statusId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "GetPharmaciesAgrupatedByOperator - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "offset",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": 0
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "SetCurrencyPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/Pharmacy/WhatsappQrBatch - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyIds",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/Pharmacy/WhatsappQr - Escenario Negativo - Invalid PharmacyId",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/PwaQr - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PixelsPerModule",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/PwaQr - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/PwaQr - Escenario Negativo - PharmacyId inválido",
+      "type": "Query Parameter",
+      "name": "PixelsPerModule",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "fieldToChange",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "valueChange",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "filters.query",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "filters.orderDate",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "filters.orderName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "filters.orderCufe",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "filters.limit",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": 0
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "filters.offset",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": 0
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "filters.statusId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacies[0].id",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacies[0].statusId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "pharmacies[0].fantasyName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "pharmacies[0].internalCode",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "disabledReasonInfo.disabledReasonId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": 0
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "disabledReasonInfo.disabledReasonOtherDescription",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Negativo - Body inválido",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "fieldToChange",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Negativo - Body inválido",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "valueChange",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Negativo - Body inválido",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "filters.query",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Negativo - Body inválido",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "filters.orderDate",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Negativo - Body inválido",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "filters.orderName",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Negativo - Body inválido",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "filters.orderCufe",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Negativo - Body inválido",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "filters.limit",
+      "value": "{{REEMPLAZAR_CON_NUMERO_INVALIDO}}",
+      "original_value_in_collection": 0
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Negativo - Body inválido",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "filters.offset",
+      "value": "{{REEMPLAZAR_CON_NUMERO_INVALIDO}}",
+      "original_value_in_collection": 0
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Negativo - Body inválido",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacies[0].id",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Negativo - Body inválido",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacies[0].statusId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Negativo - Body inválido",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "pharmacies[0].fantasyName",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/PharmacyMassiveUpdate - Escenario Negativo - Body inválido",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "pharmacies[0].internalCode",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/ExportFailurePharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "failedUpdates[0].pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/ExportFailurePharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "failedUpdates[0].internalCode",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/ExportFailurePharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "failedUpdates[0].pharmacyName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/ExportFailurePharmacyMassiveUpdate - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "failedUpdates[0].errorMessage",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/ExportFailurePharmacyMassiveUpdate - Escenario Negativo (Body Inválido)",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "failedUpdates[0].errorMessage",
+      "value": "{{REEMPLAZAR_CON_NUMERO_INVALIDO}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/SendOperatorNotification - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/SendOperatorNotification - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "stateId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/SendOperatorNotification - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "orderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/SendOperatorNotification - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "orderKey",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/SendOperatorNotification - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "customerFullName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/SendOperatorNotification - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "rejectedReason",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/SendOperatorNotification - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "notificationType",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/SendOperatorNotification - Escenario Negativo (Body Inválido)",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "orderKey",
+      "value": "{{REEMPLAZAR_CON_NUMERO_INVALIDO}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/SendOperatorNotification - Escenario Negativo (Body Inválido)",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "rejectedReason",
+      "value": "{{REEMPLAZAR_CON_NUMERO_INVALIDO}}",
+      "original_value_in_collection": false
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/SendOperatorNotification - Escenario Negativo (Body Inválido)",
+      "type": "Body Parameter (Invalid String Placeholder)",
+      "name": "notificationType",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/GetNearbyPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "healthInsuranceId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/GetNearbyPharmacy - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "homeDelivery",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/GetNearbyPharmacy - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "onlinePayment",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/GetPharmacyByCufe - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "cufe",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/GetPharmacyCountByFilter - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "query",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/AssignDeliveryAreaToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetDeliveryAreaFromPharmacy - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetDeliveryAreaFromPharmacy - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/AssignBaseAmountToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/GetBaseAmountFromPharmacy - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/GetSocialWorkByPharmacy - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/AssignCoverageRangeToPharmacy - POST - Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetCoverageRangeFromPharmacy - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetCoverageRangeFromPharmacy - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "DeleteCoverageRangeFromPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/AssignLimitAmountToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Pharmacy/AssignLimitAmountToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "limitAmount",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": 1000
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/GetLimitAmountFromPharmacy - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/GetLimitAmountFromPharmacy - Escenario Negativo - Invalid PharmacyId",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/Pharmacy/GetPharmacyGroup - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/Pharmacy/GetDeliveryMethods - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/Pharmacy/GetDeliveryMethodsComplete - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/Pharmacy/GetDeliveryMethodsComplete - Escenario Negativo - PharmacyId inválido",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/Pharmacy/SetDeliveryMethods - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/Pharmacy/SetDeliveryMethods - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "applicationId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/notification - GET - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/notification - GET - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Pharmacy/notification - PUT - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Pharmacy/notification - PUT - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "sendMail",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Pharmacy/notification - PUT - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "sendWhatsApp",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/GetOnlineStatus - GET - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/GetOnlineStatus - GET - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "PATCH ",
+      "scenario_name": "/api/v1/Pharmacy/UpdateOnlineStatus - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "PATCH ",
+      "scenario_name": "/api/v1/Pharmacy/UpdateOnlineStatus - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "onlineStatus",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Pharmacy/{pharmacyId}/StockAvailable - Escenario Positivo (PUT)",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Pharmacy/{pharmacyId}/StockAvailable - Escenario Positivo (PUT)",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "stockAvailable",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Pharmacy/{pharmacyId}/StockAvailable - Escenario Negativo (PUT - Invalid body)",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Pharmacy/{pharmacyId}/StockAvailable - Escenario Positivo (GET)",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyAttentionDays/AssignSchedullesToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyAttentionDays/AssignSchedullesToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "applicationId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyAttentionDays/AssignSchedullesToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "days[0].day",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": 1
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyAttentionDays/AssignSchedullesToPharmacy - Escenario Negativo (Omitir pharmacyId)",
+      "type": "Body Parameter (UUID)",
+      "name": "applicationId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyAttentionDays/AssignSchedullesToPharmacy - Escenario Negativo (Omitir pharmacyId)",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "days[0].day",
+      "value": "{{REEMPLAZAR_CON_NUMERO_INVALIDO}}",
+      "original_value_in_collection": 1
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/PharmacyAttentionDays/GetPharmacySchedulles - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "FarmaciaId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/PharmacyBankDetails/SetPharmacyBankDetails - PUT - Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/PharmacyBankDetails/SetPharmacyBankDetails - PUT - Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "default",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/PharmacyBankDetails/SetPharmacyBankDetails - PUT - Negativo (Body inválido)",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "cbu",
+      "value": "{{REEMPLAZAR_CON_NUMERO_INVALIDO}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetPharmacyBankDetails - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetPharmacyBankDetailDefault - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyClosingDays/AssignClosingDaysToPharmacy - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "applicationId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyClosingDays/AssignClosingDaysToPharmacy - POST - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "forceEntry",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyClosingDays/AssignClosingDaysToPharmacy - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "closureReasonId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyClosingDays/AssignClosingDateWithPrevToPharmacy - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "applicationId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyClosingDays/AssignClosingDateWithPrevToPharmacy - POST - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "forceEntry",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyClosingDays/AssignClosingDateWithPrevToPharmacy - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "closureReasonId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyClosingDays/AssingClosingDateToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyClosingDays/AssingClosingDateToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "forceEntry",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyClosingDays/AssingClosingDateToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "closureReasonId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyClosingDays/AssingClosingDateToPharmacy - Escenario Negativo (Omitir pharmacyId)",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "forceEntry",
+      "value": "{{REEMPLAZAR_CON_NUMERO_INVALIDO}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyClosingDays/AssingClosingDateToPharmacy - Escenario Negativo (Omitir pharmacyId)",
+      "type": "Body Parameter (UUID)",
+      "name": "closureReasonId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/PharmacyClosingDays/GetClosingDaysByPharmacy - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/PharmacyClosingDays/GetClosingDaysByPharmacy - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/PharmacyDeliveryType/GetDeliveryTypePharmacyId - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/PharmacyDeliveryType/GetDeliveryTypePharmacyId - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyDeliveryType/AssignDeliveryTypeToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/PharmacyDisabledReasons/ExportHistory - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/PharmacyDisabledReasons/ExportHistory - Escenario Negativo - Invalid pharmacyId",
+      "type": "Query Parameter",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/PharmacyDisabledReasons/GetEnabledHistory - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/PharmacyDisabledReasons/GetEnabledHistory - Escenario Negativo - Invalid pharmacyId",
+      "type": "Query Parameter",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/GetPharmacyDrugstoreByIds - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "DrugstoreId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/GetPharmacyDrugstoreByIds - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/GetPharmacyDrugstoreByIds - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "DrugstoreId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/GetPharmacyDrugstoreByIds - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/GetPharmacyDrugstoreByPharmacyId - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/GetPharmacyDrugstoreByPharmacyId - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/CreatePharmacyDrugstore - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/CreatePharmacyDrugstore - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "drugstoreId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/CreatePharmacyDrugstore - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "applicationId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/CreatePharmacyDrugstore - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "accountNumber",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/CreatePharmacyDrugstore - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "position",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": 0
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/CreatePharmacyDrugstore - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "active",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/CreatePharmacyDrugstore - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (Invalid String Placeholder)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/CreatePharmacyDrugstore - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (Invalid String Placeholder)",
+      "name": "drugstoreId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/UpdatePharmacyDrugstore - POST - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "position",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": 1
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/UpdatePharmacyDrugstore - POST - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "active",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/UpdatePharmacyDrugstore - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (Invalid String Placeholder)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyDrugstore/UpdatePharmacyDrugstore - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (Invalid String Placeholder)",
+      "name": "drugstoreId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/PharmacyMPCredential/SetPharmacyMPCredential - PUT - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (Invalid String Placeholder)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetPharmacyMPCredential - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetPharmacyMPCredential - Escenario Negativo - Invalid PharmacyId",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/PharmacyOperator/UpdatePharmacyOperator - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "operatorId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/PharmacyPaymentMethod/GetPharmacyPaymentMethodsByPharmacyId - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/PharmacyPaymentMethod/GetPharmacyPaymentMethodsByPharmacyId - Escenario Negativo - PharmacyId inválido",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "PUT /api/v1/PharmacyPaymentMethod/SetPharmacyPaymentMethods - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "PUT /api/v1/PharmacyPaymentMethod/SetPharmacyPaymentMethods - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "paymentMethods[0].id",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "PUT /api/v1/PharmacyPaymentMethod/SetPharmacyPaymentMethods - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "paymentMethods[0].active",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "PUT /api/v1/PharmacyPaymentMethod/SetPharmacyPaymentMethods - Escenario Negativo - Body inválido",
+      "type": "Body Parameter (Invalid String Placeholder)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "PUT /api/v1/PharmacyPaymentMethod/SetPharmacyPaymentMethods - Escenario Negativo - Body inválido",
+      "type": "Body Parameter (Invalid String Placeholder)",
+      "name": "paymentMethods[0].id",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/PharmacyPaymentType/GetPaymentTypeByPharmacyId - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/PharmacyPaymentType/GetPaymentTypeByPharmacyId - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/PharmacyPaymentTypePaymentMethod/AssignPaymentTypePaymentMethodToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/PharmacyPaymentTypePaymentMethod/AssignPaymentTypePaymentMethodToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "payments[0].paymentTypeId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/PharmacyPaymentTypePaymentMethod/AssignPaymentTypePaymentMethodToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "applicationId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetPaymentTypePaymentMethodByPharmacyId - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetPaymentTypePaymentMethodByPharmacyId - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "SetPharmacyPaywayCredential - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "SetPharmacyPaywayCredential - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "siteId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetPharmacyPaywayCredentialByPharmacyId - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetPharmacyPaywayCredentialByPharmacyId - Escenario Negativo - Invalid pharmacyId",
+      "type": "Query Parameter",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyRequest/CreateRequestPharmacy - POST - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "questions[0].answer",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyRequest/GetPharmacyRequest - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "offset",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": 0
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyRequest/GetPharmacyRequest - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyRequestState",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyRequest/UpdatePharmacyRequestStatus - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyRequestId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyRequest/UpdatePharmacyRequestStatus - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyRequestStateId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyRequest/UpdatePharmacyRequestStatus - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "preferredDrugstoreViewModel.drugstoreId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/PharmacyRequest/ExportPharmacyRequests - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyRequestState",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/PharmacyRequest/ExportPharmacyRequests - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "query",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/PharmacyRequest/GetPharmacyRequestCountByFilter - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "query",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "AssignSpecialSchedullesToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "AssignSpecialSchedullesToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "applicationId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "AssignSpecialSchedullesToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "days[0].day",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "AssignSpecialSchedullesToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "days[0].schedulles[0].open",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "AssignSpecialSchedullesToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "days[0].schedulles[0].close",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "AssignSpecialSchedullesToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "days[0].schedulles[0].onDuty",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "AssignSpecialSchedullesToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "days[0].hours24",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "AssignSpecialSchedullesToPharmacy - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "forceEntry",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "AssignSpecialSchedullesToPharmacy - Escenario Negativo (Missing required fields)",
+      "type": "Body Parameter (UUID)",
+      "name": "applicationId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "AssignSpecialSchedullesToPharmacy - Escenario Negativo (Missing required fields)",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "days[0].day",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "AssignSpecialSchedullesToPharmacy - Escenario Negativo (Missing required fields)",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "days[0].schedulles[0].open",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "AssignSpecialSchedullesToPharmacy - Escenario Negativo (Missing required fields)",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "days[0].schedulles[0].close",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "AssignSpecialSchedullesToPharmacy - Escenario Negativo (Missing required fields)",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "days[0].schedulles[0].onDuty",
+      "value": "{{REEMPLAZAR_CON_NUMERO_INVALIDO}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "AssignSpecialSchedullesToPharmacy - Escenario Negativo (Missing required fields)",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "days[0].hours24",
+      "value": "{{REEMPLAZAR_CON_NUMERO_INVALIDO}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "AssignSpecialSchedullesToPharmacy - Escenario Negativo (Missing required fields)",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "forceEntry",
+      "value": "{{REEMPLAZAR_CON_NUMERO_INVALIDO}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetSpecialSchedulleByPharmacy - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "SetPharmacyOpen - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyUser/CreateDefaultPharmacyUser - POST - Escenario Positivo",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "filters.offset",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": 0
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PharmacyUser/CreateDefaultPharmacyUser - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "filters.statusId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/PreferredDrugstore - GET - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/PreferredDrugstore - GET - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "active",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PreferredDrugstore - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/PreferredDrugstore - POST - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "drugstoreId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/PreferredDrugstore - PUT - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/PreferredDrugstore - PUT - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "currentDrugstoreId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/PreferredDrugstore - PUT - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "newDrugstore.drugstoreId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/PreferredDrugstore/getForSelects - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "active",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/PreferredDrugstore/getForSelects - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "active",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "xxxxxxx"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Prescription/GetPrescriptionById - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "PrescriptionId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Prescription/GetPrescriptionById - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "PrescriptionId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "xxxxxxx"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetPrescriptionsByOrderInstanceId - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "OrderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetPrescriptionsByOrderAttachmentId - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "OrderAttachmentId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/CreatePrescription - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "orderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/CreatePrescription - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/CreatePrescription - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "customerAffiliateId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/CreatePrescription - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "name",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/CreatePrescription - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "lastName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/CreatePrescription - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "registrationNumber",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/CreatePrescription - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "registrationType",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/CreatePrescription - Escenario Negativo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescriptionProfessional - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "id",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescriptionProfessional - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "orderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescriptionProfessional - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescriptionProfessional - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "customerAffiliateId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescriptionProfessional - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "professionalId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescriptionProfessional - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "name",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescriptionProfessional - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "lastName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescriptionProfessional - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "registrationNumber",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescriptionProfessional - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "registrationType",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescriptionProfessional - Escenario Negativo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "id",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescriptionProfessional - Escenario Negativo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "orderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescriptionProfessional - Escenario Negativo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescriptionProfessional - Escenario Negativo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "customerAffiliateId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescriptionProfessional - Escenario Negativo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "name",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescriptionProfessional - Escenario Negativo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "lastName",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescriptionProfessional - Escenario Negativo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "registrationType",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "orderInstanceItemId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "prescriptionId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "orderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "orderAttachmentId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "orderAttachmentPath",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "prescriptionAffiliate.customerAffiliateId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "prescriptionAffiliate.coverageCustomerAffiliateId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "prescriptionAffiliate.coverageCustomerAffiliatePlanId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.coverageName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.coveragePlanName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.customerAffiliateName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.customerAffiliateLastName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.customerAffiliateNumber",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "prescriptionProfessional.professionalId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionProfessional.name",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionProfessional.lastName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionProfessional.registrationNumber",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingPrescription - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionProfessional.registrationType",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/UnassingPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "orderInstanceItemId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/UnassingPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/UnassingPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "orderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/UnassingPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/UnassingPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "orderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "orderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "orderAttachmentId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "orderAttachmentPath",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.customerAffiliateId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.coverageCustomerAffiliateId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.coverageCustomerAffiliatePlanId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.coverageName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.coveragePlanName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.customerAffiliateName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.customerAffiliateLastName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.customerAffiliateNumber",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionProfessional.professionalId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionProfessional.name",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionProfessional.lastName",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionProfessional.registrationNumber",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionProfessional.registrationType",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "orderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "orderAttachmentId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "orderAttachmentPath",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.customerAffiliateId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.coverageCustomerAffiliateId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.coverageCustomerAffiliatePlanId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.coverageName",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.coveragePlanName",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.customerAffiliateName",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.customerAffiliateLastName",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionAffiliate.customerAffiliateNumber",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionProfessional.professionalId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionProfessional.name",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionProfessional.lastName",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionProfessional.registrationNumber",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/AssingBatchPrescription - POST - Escenario Negativo - Invalid Body",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "prescriptionProfessional.registrationType",
+      "value": "{{REEMPLAZAR_CON_VALOR_INVALIDO}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Prescription/GetPrescriptionProfessionalByQuery - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/Prescription/GetPrescriptionProfessionalByQuery - Escenario Positivo",
+      "type": "Query Parameter",
+      "name": "query",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescription - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "id",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescription - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "orderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Prescription/UpdatePrescription - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GetOrderAttachmentById - Escenario Negativo - Invalid ManualId",
+      "type": "Query Parameter",
+      "name": "ManualId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "invalid_uuid"
+    },
+    {
+      "endpoint": "PUT ",
+      "scenario_name": "/api/v1/ProxyCoreOrders/Order/RejectOrderByPharmacy - Escenario Positivo",
+      "type": "Body Parameter (UUID)",
+      "name": "rejectionReasonId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/ProxyCoreOrders/Product/GetProductStock - Escenario Positivo",
+      "type": "Path Parameter (UUID)",
+      "name": "UUID en URL: '3fa85f64-5717-4562-b3fc-2c963f66afa6'",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Sgf/transaccionadesfa - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "usuarioPrestadorAdesfa",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Sgf/transaccionadesfa - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "clavePrestadorAdesfa",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "/api/v1/Sgf/transaccionadesfa - Escenario Positivo",
+      "type": "Body Parameter (String Placeholder)",
+      "name": "mensajeXML",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": "string"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "/api/v1/TemporaryLegalAgreements/GetByAppId - Escenario Negativo",
+      "type": "Query Parameter",
+      "name": "appId",
+      "value": "{{REEMPLAZAR_CON_UUID_INVALIDO}}",
+      "original_value_in_collection": "xxxxxxx"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/TemporaryPaymentLink/Upsert",
+      "type": "Body Parameter (UUID)",
+      "name": "pharmacyId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/TemporaryPaymentLink/Upsert",
+      "type": "Body Parameter (UUID)",
+      "name": "orderId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/TemporaryPaymentLink/Upsert",
+      "type": "Body Parameter (UUID)",
+      "name": "orderInstanceId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/TemporaryPaymentLink/Upsert",
+      "type": "Body Parameter (Numeric Placeholder)",
+      "name": "sendMessage",
+      "value": "{{REEMPLAZAR_CON_ID_REAL}}",
+      "original_value_in_collection": true
+    },
+    {
+      "endpoint": "POST ",
+      "scenario_name": "POST /api/v1/TemporaryPaymentLink/Upsert",
+      "type": "Body Parameter (UUID)",
+      "name": "internalId",
+      "value": "{{REEMPLAZAR_CON_UUID_REAL}}",
+      "original_value_in_collection": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+    },
+    {
+      "endpoint": "GET ",
+      "scenario_name": "GET /api/v1/TermsAndConditions/acceptance",
+      "type": "Query Parameter",
+      "name": "Version",
+      "value": "{{REEMPLAZAR_CON_VALOR_REAL}}",
+      "original_value_in_collection": ""
+    }
+  ]
+}
